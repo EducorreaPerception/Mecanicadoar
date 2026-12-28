@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sistema Mecânica do Ar</title>
+<meta name="claude:search" content="Protótipo navegável do sistema de gestão da Mecânica do Ar, empresa de climatização e PMOC. Tem login, painel do administrador (OS, chamados, clientes, equipamentos, PMOC, financeiro, estoque), app do técnico e portal do cliente. Parecido com um ERP de field service para manutenção de ar-condicionado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="logo.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="root"></div>
+<div id="drawer-wrap" class="wrap-hide"></div>
+<div id="modal-wrap" class="wrap-hide"></div>
+<div id="toast"></div>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="admin.js"></script>
+<script src="portal.js"></script>
+<script>boot();</script>
+</body>
+</html>
